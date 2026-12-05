@@ -33,15 +33,21 @@ Need a customer's solution to genuinely *diverge* (different features, not just 
 
 ## Deploy owns what it installs
 
-Every entity a Solution installs — app, workflow, form, agent, table, config declaration — is **deploy-owned**. The platform writes these records at install or deploy time and treats them as read-only afterward. Editing a solution-managed entity through the live create/update verbs returns a `409`: deploy owns that record, and a stray live edit would silently diverge from the source the next deploy reconciles against.
+A Solution’s source owns the portable content it installs, including apps,
+workflows, forms, agents, tables, and config declarations. Edit that content in
+the source workspace and redeploy. Bifrost applies the current bundle and removes
+managed entities that are no longer in it. For a Git-connected install, an
+automatic pull can apply the same update.
 
-Updates flow through the package, not the entity. You change the source workspace and run `bifrost solution deploy` (a full replace — the server upserts everything in the bundle and deletes managed entities no longer present). For git-connected installs the same update can arrive by auto-pull from the repo. The lifecycle is deliberate: the definition is the source of truth, and the install is a faithful, replaceable projection of it.
+Instance settings such as connection credentials and workflow run identities
+belong to the install. Choose the identity for each installed workflow in
+**View Settings → Access → Runs Unattended As**. Redeploys keep that choice. A
+new install uses the default identity for its scope until you choose one there.
+[Choose an identity for a Solution workflow](/docs/how-to-guides/workflows/unattended-runs/#choose-an-identity-for-a-solution-workflow).
 
-<Aside type="caution" title="Why read-only matters">
-Because deploy is a full replace, a live edit to a managed entity isn't just unsupported — it's actively unsafe. The next deploy reconciles the install against the source bundle and would overwrite the edit. The `409` is the platform refusing to let you create that kind of silent drift. To change a managed entity, edit its content in the source workspace (`.bifrost/*.yaml` or the app/workflow source) and redeploy.
-</Aside>
-
-Capturing existing loose entities into an install is the one path that adds managed entities outside a normal deploy (`bifrost solution capture`). Even then, ownership is server-tracked: once captured, the entity is solution-managed and read-only like everything else the install owns.
+You can also bring existing entities under deploy ownership with
+`bifrost solution capture`. After capture, edit their portable content in the
+Solution’s source.
 
 ## Three lifecycle modes
 
