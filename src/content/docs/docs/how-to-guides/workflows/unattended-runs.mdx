@@ -12,14 +12,9 @@ the executing identity and the permissions added by the workflow.
 ## What each trigger runs as
 
 - A form, app, CLI, agent, or API call runs as the calling user.
-- A schedule or webhook run has no human caller. It runs in the source's
-  organization context under the platform's service identity for that scope.
-- Solution ownership supplies the install context; it does not replace the
-  trigger’s run identity. A Solution-managed workflow cannot carry a custom run
-  identity; `workflows update
-  --run-as` refuses with `409 Conflict: Solution-managed entities can only be
-  managed by deployment methods`, and the portable workflow manifest has no
-  run-identity field.
+- A schedule or webhook uses the workflow’s selected run identity. If you leave
+  it on **Default Identity**, Bifrost uses the default for the workflow’s
+  organization or the Global Default Identity for a global workflow.
 
 ## Why an integration read can fail
 
@@ -35,8 +30,8 @@ workflow’s declared permissions.
 <Aside type="caution">
 Do not broaden secret-read access across the organization's default identity to
 work around one workflow. For a Solution, declare only the permissions that
-workflow needs and have a Platform Admin approve them. A dedicated identity is
-also an option for a workflow outside a Solution.
+workflow needs and have a Platform Admin approve them. Use a dedicated identity
+when the workflow needs its own organization access.
 </Aside>
 
 ## Declare permissions in a Solution
@@ -54,8 +49,7 @@ requested_permissions:
 
 Declare each additional permission the workflow needs; this example is not a
 complete permission list for every integration. These permissions add powers to
-the run identity within its existing organization reach. They do not grant
-access to additional organizations or attach a custom identity to the Solution.
+the selected run identity within the organizations it can already access.
 
 <Aside type="note">
 The approval steps below require a Bifrost release containing
@@ -77,20 +71,25 @@ request keeps its approval on redeployment; a changed request needs approval
 again. Revoked or stale approval adds no permissions. The workflow’s run
 identity and organization reach stay unchanged.
 
-Custom run identities remain a separate limitation: Solution-managed workflows
-cannot be reassigned with `workflows update --run-as`, and the portable manifest
-has no run-identity field. That limitation does not require moving a workflow
-outside its Solution just to add approved workflow permissions.
+## Choose an identity for a Solution workflow
 
-## Other options
+On a Bifrost version that supports this setting for Solution workflows, open
+**Workflows**, open the workflow’s actions menu, then choose **View Settings →
+Access**. Under **Runs Unattended As**, choose an identity or create a dedicated
+one for the workflow. You need permission to edit the workflow and to delegate
+the permissions held by the identity you choose.
 
-- **Run manually while tuning.** A manual run uses the operator’s permissions;
-  verify the unattended trigger separately before relying on it.
-- **Use a dedicated identity outside a Solution** when the workflow needs a
-  different run identity. Create an identity in the appropriate organization,
-  grant only the required permissions, and use `workflows update --run-as`.
-  This is an alternative for changing identity, not a prerequisite for
-  Solution-declared permissions.
+You can also set or reset the identity with the CLI:
+
+```sh
+bifrost workflows update <workflow> --run-as <identity>
+bifrost workflows update <workflow> --run-as-default
+```
+
+Your choice stays with this install across redeploys. A workflow installed from
+an export starts with the default identity for its scope. If you move an install
+to another organization, Bifrost lists any workflows whose identity needs to
+change before the move can proceed.
 
 ## Verify the real execution identity
 
