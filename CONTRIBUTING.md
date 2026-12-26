@@ -41,7 +41,7 @@ See [NOTICE.md](NOTICE.md), [LICENSE](LICENSE), and [LICENSE-CODE](LICENSE-CODE)
 
 ## Review and merge
 
-External pull requests need maintainer review before merge. Maintainer-authored changes still go through a pull request and the same required checks. Request independent review for changes to build, licensing, or publication behavior.
+External pull requests need maintainer review before merge. For corrections to existing guides under `src/content/docs/docs/`, a designated maintainer agent can complete that review, including for first-time contributors. Record the reviewed commit and evidence in the review task. Verify claims against the documented release, check examples and links, and review the full diff again after any push. This delegation excludes executable MDX, new pages, navigation, assets, tooling, licensing, publication changes and unresolved product claims. GitHub-required approvals and explicit holds still apply. Maintainer-authored changes still go through a pull request and the same required checks. Request independent review for changes to build, licensing, or publication behavior.
 
 Maintainers should keep `main` protected: require pull requests, the `docs-quality` status check, and resolved conversations. Do not allow direct pushes, force pushes, or branch deletion. First-time external contributions require maintainer review before merge.
 
