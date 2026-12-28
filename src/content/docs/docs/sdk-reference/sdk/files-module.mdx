@@ -31,6 +31,7 @@ from bifrost import files
 | `files.read_bytes()` | `bytes` | Read a binary file |
 | `files.write()` | `None` | Write text |
 | `files.write_bytes()` | `None` | Write binary data |
+| `files.upload()` | `FileUploadResult` | Upload bytes or a known-length async stream |
 | `files.list()` | `list[str]` | List files in a directory |
 | `files.delete()` | `None` | Delete a file |
 | `files.move()` | `str` | Move one file within a location |
@@ -141,6 +142,16 @@ Write binary data, with the same `expected_version` and `create_only` preconditi
 ```python
 await files.write_bytes("logo.png", image_bytes, location="workspace")
 ```
+
+## files.upload()
+
+Upload bytes or an async stream directly to managed storage. For a stream, pass its exact byte length as `size`. The SDK applies the storage provider’s signed headers and calculates SHA-256. Pass `sha256` to check an expected digest.
+
+```python
+result = await files.upload("reports/totals.csv", b"total\n42\n", location="uploads", content_type="text/csv")
+```
+
+If the storage write succeeds but completion fails, the object can exist without finalized metadata. Check its state before retrying.
 
 ## files.list()
 

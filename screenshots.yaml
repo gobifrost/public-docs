@@ -42,8 +42,8 @@ entries:
       type: how-to
       heading: Review and Apply a Conversion
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:12.591Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:30.784Z'
   - id: base-role-defaults
     image: src/assets/public-docs/settings/base-role-defaults.png
     route: /settings/base-role-defaults
@@ -69,8 +69,8 @@ entries:
       type: how-to
       heading: Choose a Provisioning Default
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:12.639Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:30.848Z'
   - id: apps-sdk-updates
     image: src/assets/public-docs/apps/sdk-updates.png
     route: /apps
@@ -94,8 +94,8 @@ entries:
       type: how-to
       heading: Update Apps from the UI
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:12.719Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:30.895Z'
   - id: core-concepts-apps
     image: src/assets/public-docs/core-concepts/apps.png
     route: /apps
@@ -105,8 +105,8 @@ entries:
       type: explanation
       heading: What is App Builder?
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:12.782Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:30.948Z'
   - id: core-concepts-forms-list
     image: src/assets/public-docs/core-concepts/forms-list.png
     route: /forms
@@ -116,8 +116,8 @@ entries:
       type: explanation
       heading: What Are Forms?
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:12.863Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:30.993Z'
   - id: core-concepts-form-builder
     image: src/assets/public-docs/core-concepts/form-builder.png
     route: /forms/new
@@ -127,8 +127,8 @@ entries:
       type: explanation
       heading: Form Builder
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:12.938Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:31.060Z'
   - id: publishing-and-embedding-form
     image: src/assets/public-docs/forms/publish-embed.png
     route: /forms/9f1e9a02-3c1d-4a52-9c5b-1c2db1a55d20/edit
@@ -162,8 +162,8 @@ entries:
       type: how-to
       heading: Embed on a public website
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:12.973Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:31.118Z'
   - id: publishing-and-embedding-private-link
     image: src/assets/public-docs/forms/private-link.png
     route: /forms/9f1e9a02-3c1d-4a52-9c5b-1c2db1a55d20/edit
@@ -196,8 +196,8 @@ entries:
       type: how-to
       heading: Share a private link
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:13.004Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:31.153Z'
   - id: publishing-and-embedding-hmac
     image: src/assets/public-docs/forms/hmac-embed.png
     route: /forms/9f1e9a02-3c1d-4a52-9c5b-1c2db1a55d20/edit
@@ -220,7 +220,8 @@ entries:
         - wait_for: '[role="dialog"]:has-text("Share Employee Onboarding Request")'
         - click: '[role="tab"]:has-text("HMAC")'
         - wait_for: '[role="dialog"]:has-text("Halo Production")'
-        - wait_for: '[role="dialog"]:has-text("Embed Code") button:has-text("Copy")'
+        - wait_for: '[role="dialog"]:has-text("Show Execution After Submission")'
+        - wait_for: '[role="dialog"] button:has-text("Example Embed Code")'
         - wait_ms: 300
       crop:
         x: 300
@@ -232,8 +233,8 @@ entries:
       type: how-to
       heading: Embed with HMAC
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:13.042Z'
+      bifrost_sha: 72fc07f5fcdd45fc81482fb2283f4a2899fd7084
+      timestamp: '2026-12-28T23:16:01.649Z'
   - id: publishing-and-embedding-solution-contents
     image: src/assets/public-docs/forms/solution-contents-share.png
     route: /solutions/11111111-1111-1111-1111-111111111111
@@ -293,8 +294,8 @@ entries:
       type: how-to
       heading: Open Share
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:13.079Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:31.192Z'
   - id: core-concepts-integrations
     image: src/assets/public-docs/core-concepts/integrations.png
     route: /integrations
@@ -310,8 +311,8 @@ entries:
       type: explanation
       heading: What Are Integrations?
     captured_at:
-      bifrost_sha: 55bdecbd9e25eab032ef5fd5ccdfcbe47c13f767
-      timestamp: '2026-11-28T16:04:18.876Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:31.234Z'
   - id: core-concepts-dashboard
     image: src/assets/public-docs/core-concepts/dashboard.png
     route: /dashboard
@@ -321,8 +322,8 @@ entries:
       type: explanation
       heading: Dashboard
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:13.174Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:31.276Z'
   - id: core-concepts-home
     image: src/assets/public-docs/core-concepts/home.png
     route: /
@@ -346,8 +347,8 @@ entries:
       type: explanation
       heading: Home workspace
     captured_at:
-      bifrost_sha: a0f838bd6fe2c8bc8177b358902ac99a808a40d1
-      timestamp: '2026-11-07T01:38:55.420Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:31.313Z'
   - id: core-concepts-workflows
     image: src/assets/public-docs/core-concepts/workflows.png
     route: /workflows
@@ -357,8 +358,8 @@ entries:
       type: explanation
       heading: What Are Workflows?
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:13.227Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:31.350Z'
   - id: getting-started-creating-forms-image
     image: src/assets/public-docs/creating-forms/image.png
     route: /forms/new
@@ -382,8 +383,8 @@ entries:
       type: tutorial
       heading: Create the Form
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:13.513Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:31.449Z'
   - id: creating-forms-image-2
     image: src/assets/public-docs/creating-forms/image-2.png
     route: /forms
@@ -401,8 +402,8 @@ entries:
       type: tutorial
       heading: Test the Form
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:13.597Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:31.520Z'
   - id: getting-started-first-workflow-image
     image: src/assets/public-docs/first-workflow/image.png
     route: /workflows
@@ -448,8 +449,8 @@ entries:
       type: tutorial
       heading: Create the Workflow
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:13.677Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:31.595Z'
   - id: first-workflow-image-3
     image: src/assets/public-docs/first-workflow/image-3.png
     route: /history
@@ -471,8 +472,8 @@ entries:
       type: tutorial
       heading: Expected Result
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:13.749Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:31.682Z'
   - id: integrations-image-3
     image: src/assets/public-docs/integrations/image-3.png
     route: /integrations
@@ -551,8 +552,8 @@ entries:
       type: tutorial
       heading: Create Integration in Bifrost
     captured_at:
-      bifrost_sha: 55bdecbd9e25eab032ef5fd5ccdfcbe47c13f767
-      timestamp: '2026-11-28T16:07:14.455Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:31.731Z'
   - id: integrations-image-7
     image: src/assets/public-docs/integrations/image-7.png
     route: /integrations
@@ -577,8 +578,8 @@ entries:
       type: tutorial
       heading: Authorize the Connection
     captured_at:
-      bifrost_sha: 55bdecbd9e25eab032ef5fd5ccdfcbe47c13f767
-      timestamp: '2026-11-28T16:04:19.013Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:31.809Z'
   - id: creating-forms-image-3
     image: src/assets/public-docs/creating-forms/image-3.png
     route: /forms/new
@@ -587,7 +588,7 @@ entries:
       actions:
         - click: '[role="dialog"] button:has-text("Cancel")'
         - wait_for_hidden: '[role="dialog"]:has-text("Form Information")'
-        - wait_for: button[title="Add Field"]
+        - wait_for: button[aria-label="Add Field"]
       crop:
         x: 256
         'y': 160
@@ -598,8 +599,8 @@ entries:
       type: how-to
       heading: Form Builder
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:13.918Z'
+      bifrost_sha: 72fc07f5fcdd45fc81482fb2283f4a2899fd7084
+      timestamp: '2026-12-28T23:16:01.676Z'
   - id: creating-forms-image-4
     image: src/assets/public-docs/creating-forms/image-4.png
     route: /forms/new
@@ -608,7 +609,7 @@ entries:
       actions:
         - click: '[role="dialog"] button:has-text("Cancel")'
         - wait_for_hidden: '[role="dialog"]:has-text("Form Information")'
-        - wait_for: button[title="Add Field"]
+        - wait_for: button[aria-label="Add Field"]
       crop:
         x: 571
         'y': 234
@@ -619,8 +620,8 @@ entries:
       type: how-to
       heading: Form Builder
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:13.951Z'
+      bifrost_sha: 72fc07f5fcdd45fc81482fb2283f4a2899fd7084
+      timestamp: '2026-12-28T23:16:01.709Z'
   - id: creating-forms-image-5
     image: src/assets/public-docs/creating-forms/image-5.png
     route: /forms/new
@@ -628,8 +629,8 @@ entries:
     capture:
       actions:
         - click: '[role="dialog"] button:has-text("Cancel")'
-        - wait_for: button[title="Add Field"]
-        - click: button[title="Add Field"]
+        - wait_for: button[aria-label="Add Field"]
+        - click: button[aria-label="Add Field"]
         - wait_for: '[role="dialog"]:has-text("Add Field")'
         - click: label:has-text("Visibility Expression")
         - wait_ms: 800
@@ -643,8 +644,8 @@ entries:
       type: how-to
       heading: Visibility Expressions
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:14.007Z'
+      bifrost_sha: 72fc07f5fcdd45fc81482fb2283f4a2899fd7084
+      timestamp: '2026-12-28T23:16:01.774Z'
   - id: screenshots-visibility-expression
     image: src/assets/public-docs/screenshots/visibility-expression.png
     route: /forms/new
@@ -652,8 +653,8 @@ entries:
     capture:
       actions:
         - click: '[role="dialog"] button:has-text("Cancel")'
-        - wait_for: button[title="Add Field"]
-        - click: button[title="Add Field"]
+        - wait_for: button[aria-label="Add Field"]
+        - click: button[aria-label="Add Field"]
         - wait_for: '[role="dialog"]:has-text("Add Field")'
         - click: label:has-text("Visibility Expression")
         - wait_for: .monaco-editor textarea
@@ -668,8 +669,8 @@ entries:
       type: how-to
       heading: Add Fields with Visibility Rules
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:14.062Z'
+      bifrost_sha: 72fc07f5fcdd45fc81482fb2283f4a2899fd7084
+      timestamp: '2026-12-28T23:16:01.844Z'
   - id: installation-dashboard
     image: src/assets/public-docs/installation/dashboard.png
     route: /dashboard
@@ -679,8 +680,8 @@ entries:
       type: tutorial
       heading: Quick Start
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:14.121Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:31.855Z'
   - id: cascading-dropdowns-form-builder
     image: src/assets/public-docs/cascading-dropdowns/form-builder.png
     route: /forms/new
@@ -689,15 +690,15 @@ entries:
       actions:
         - click: '[role="dialog"] button:has-text("Cancel")'
         - wait_for_hidden: '[role="dialog"]:has-text("Form Information")'
-        - wait_for: button[title="Add Field"]
+        - wait_for: button[aria-label="Add Field"]
         - wait_ms: 200
     diataxis:
       page: src/content/docs/docs/how-to-guides/forms/cascading-dropdowns.mdx
       type: how-to
       heading: Configure Form Fields
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:14.185Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:31.915Z'
   - id: html-content-field-palette
     image: src/assets/public-docs/html-content/field-palette.png
     route: /forms/new
@@ -706,7 +707,7 @@ entries:
       actions:
         - click: '[role="dialog"] button:has-text("Cancel")'
         - wait_for_hidden: '[role="dialog"]:has-text("Form Information")'
-        - wait_for: button[title="Add Field"]
+        - wait_for: button[aria-label="Add Field"]
         - wait_for: text="HTML Content"
         - scroll_into_view: text="HTML Content"
         - wait_ms: 200
@@ -715,8 +716,8 @@ entries:
       type: how-to
       heading: Add HTML Content Field
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:14.234Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:31.977Z'
   - id: context-references-inspector
     image: src/assets/public-docs/context-references/inspector.png
     route: /forms/new
@@ -734,8 +735,8 @@ entries:
       type: how-to
       heading: Context Structure
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:14.297Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:32.034Z'
   - id: permissions-form-picker
     image: src/assets/public-docs/permissions/form-picker.png
     route: /forms/new
@@ -750,8 +751,8 @@ entries:
       type: explanation
       heading: Forms
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:14.363Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:32.088Z'
   - id: permissions-workflow-picker
     image: src/assets/public-docs/permissions/workflow-picker.png
     route: /workflows
@@ -785,8 +786,8 @@ entries:
       type: explanation
       heading: Workflows
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:14.440Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:32.138Z'
   - id: permissions-agent-picker
     image: src/assets/public-docs/permissions/agent-picker.png
     route: /agents/aaaa1111-1111-1111-1111-111111111111
@@ -819,8 +820,8 @@ entries:
       type: explanation
       heading: Agents
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:14.524Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:32.181Z'
   - id: permissions-app-picker
     image: src/assets/public-docs/permissions/app-picker.png
     route: /apps/sample-app/edit
@@ -849,8 +850,8 @@ entries:
       type: explanation
       heading: Apps
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:14.595Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:32.233Z'
   - id: operations-diagnostics-overview
     image: src/assets/public-docs/operations/diagnostics-overview.png
     route: /diagnostics
@@ -871,8 +872,8 @@ entries:
       type: how-to
       heading: Open the dashboard
     captured_at:
-      bifrost_sha: 55bdecbd9e25eab032ef5fd5ccdfcbe47c13f767
-      timestamp: '2026-11-28T16:04:19.151Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:32.288Z'
   - id: operations-diagnostics-memory-chart
     image: src/assets/public-docs/operations/diagnostics-memory-chart.png
     route: /diagnostics
@@ -902,8 +903,8 @@ entries:
       type: how-to
       heading: Memory chart
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:14.726Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:32.331Z'
   - id: operations-diagnostics-container-table
     image: src/assets/public-docs/operations/diagnostics-container-table.png
     route: /diagnostics
@@ -936,8 +937,8 @@ entries:
       type: how-to
       heading: Container cards
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:14.756Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:32.364Z'
   - id: operations-diagnostics-scheduler
     image: src/assets/public-docs/operations/diagnostics-scheduler.png
     route: /diagnostics
@@ -974,8 +975,8 @@ entries:
         - wait_for: '#platform-jobs-heading'
         - wait_ms: 300
     captured_at:
-      bifrost_sha: a0f838bd6fe2c8bc8177b358902ac99a808a40d1
-      timestamp: '2026-11-07T01:42:44.891Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:32.419Z'
   - id: operations-audit-log-overview
     image: src/assets/public-docs/operations/audit-log-overview.png
     route: /audit
@@ -990,8 +991,8 @@ entries:
       type: how-to
       heading: Open the page
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:14.914Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:32.469Z'
   - id: operations-audit-log-filters
     image: src/assets/public-docs/operations/audit-log-filters.png
     route: /audit
@@ -1012,8 +1013,8 @@ entries:
       type: how-to
       heading: Filtering
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:15.020Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:32.519Z'
   - id: operations-usage-reports-overview
     image: src/assets/public-docs/operations/usage-reports-overview.png
     route: /reports/usage
@@ -1030,38 +1031,22 @@ entries:
       type: how-to
       heading: Usage Reports
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:15.081Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:32.608Z'
   - id: operations-usage-reports-by-model
     image: src/assets/public-docs/operations/usage-reports-by-model.png
-    route: /reports/usage
-    viewport:
-      width: 1440
-      height: 1400
+    route: /reports/usage?tab=ai&pivot=model
     capture:
-      mocks:
-        - url: '**/api/reports/usage'
-          fixture: fixtures/usage-report.json
-        - url: '**/api/reports/usage?**'
-          fixture: fixtures/usage-report.json
-        - url: '**/api/organizations'
-          body: []
       actions:
-        - wait_for: text=Usage by Workflow
-        - scroll_into_view: text=Usage by Workflow
+        - wait_for: section[aria-label="Ranking"]
         - wait_ms: 300
-      crop:
-        x: 256
-        'y': 920
-        width: 1184
-        height: 480
     diataxis:
       page: src/content/docs/docs/how-to-guides/operations/usage-reports.mdx
       type: how-to
       heading: By-workflow / By-conversation / By-agent tables
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:15.136Z'
+      bifrost_sha: 72fc07f5fcdd45fc81482fb2283f4a2899fd7084
+      timestamp: '2026-12-28T23:16:01.875Z'
   - id: operations-roi-reports-overview
     image: src/assets/public-docs/operations/roi-reports-overview.png
     route: /reports/roi
@@ -1082,8 +1067,8 @@ entries:
       type: how-to
       heading: ROI Reports
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:15.204Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:32.662Z'
   - id: workflows-schedule-for-later-checkbox
     image: src/assets/public-docs/workflows/schedule-for-later-checkbox.png
     route: /workflows/hello_world/execute
@@ -1102,8 +1087,8 @@ entries:
       type: how-to
       heading: Schedule from the UI
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:15.290Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:32.715Z'
   - id: workflows-schedule-for-later-picker
     image: src/assets/public-docs/workflows/schedule-for-later-picker.png
     route: /workflows/hello_world/execute
@@ -1124,8 +1109,8 @@ entries:
       type: how-to
       heading: Schedule from the UI
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:15.381Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:32.765Z'
   - id: workflows-scheduled-execution-cancel
     image: src/assets/public-docs/workflows/scheduled-execution-cancel.png
     route: /history?status=Scheduled
@@ -1142,8 +1127,8 @@ entries:
       type: how-to
       heading: Cancel a scheduled execution
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:15.435Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:32.817Z'
   - id: about-ui-version-display
     image: src/assets/public-docs/about/ui-version-display.png
     route: /
@@ -1155,17 +1140,17 @@ entries:
         width: 1440
         height: 900
       actions:
-        - wait_for: button[aria-label="Help"]
-        - click: button[aria-label="Help"]
+        - wait_for: button[aria-label="Account menu"]
+        - click: button[aria-label="Account menu"]
         - wait_for: role=menuitem[name=/Copy version/]
         - wait_ms: 200
     diataxis:
       page: src/content/docs/docs/about/versioning.mdx
       type: reference
-      heading: Web Client Help Menu
+      heading: Web Client Account Menu
     captured_at:
-      bifrost_sha: a0f838bd6fe2c8bc8177b358902ac99a808a40d1
-      timestamp: '2026-11-07T01:38:55.467Z'
+      bifrost_sha: 72fc07f5fcdd45fc81482fb2283f4a2899fd7084
+      timestamp: '2026-12-28T23:16:01.948Z'
   - id: agents-fleet-overview
     image: src/assets/public-docs/agents/fleet-overview.png
     route: /agents
@@ -1196,8 +1181,8 @@ entries:
       type: how-to
       heading: View the dashboard
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:15.497Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:32.862Z'
   - id: agents-reviewing-runs-flipbook
     image: src/assets/public-docs/agents/reviewing-runs-flipbook.png
     route: /agents/aaaa1111-1111-1111-1111-111111111111/review
@@ -1224,8 +1209,8 @@ entries:
       type: how-to
       heading: Open the review queue
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:15.556Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:32.906Z'
   - id: agents-tune-workbench
     image: src/assets/public-docs/agents/tune-workbench.png
     route: /agents/aaaa1111-1111-1111-1111-111111111111/tune
@@ -1248,8 +1233,8 @@ entries:
       type: how-to
       heading: Open the workbench
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:15.620Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:32.949Z'
   - id: agents-run-history
     image: src/assets/public-docs/agents/run-history.png
     route: /agents/aaaa1111-1111-1111-1111-111111111111?tab=runs
@@ -1270,8 +1255,8 @@ entries:
       type: how-to
       heading: Search runs by content
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:15.678Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:32.992Z'
   - id: agents-run-detail-delegation
     image: src/assets/public-docs/agents/run-detail-delegation.png
     route: /agents/aaaa1111-1111-1111-1111-111111111111/runs/bbbb2222-2222-2222-2222-222222222222
@@ -1298,8 +1283,8 @@ entries:
       type: how-to
       heading: Drill into a delegation chain
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:15.730Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:33.042Z'
   - id: mcp-settings-page
     image: src/assets/public-docs/mcp/settings-page.png
     route: /settings/mcp
@@ -1314,8 +1299,8 @@ entries:
       type: how-to
       heading: Enable the MCP server
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:15.791Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:33.085Z'
   - id: mcp-bifrost-run-menu
     image: src/assets/public-docs/mcp/bifrost-run-menu.png
     route: /
@@ -1331,14 +1316,15 @@ entries:
         - url: '**/api/mcp/run?**'
           fixture: fixtures/mcp-run-info.json
       actions:
-        - wait_for: button[aria-label="Connect AI assistants"]
-        - click: button[aria-label="Connect AI assistants"]
+        - wait_for: button[aria-label="Account menu"]
+        - click: button[aria-label="Account menu"]
+        - click: '[role="menuitem"]:has-text("Connect AI Assistants")'
         - wait_for: text="Use Bifrost with AI"
         - wait_for: text="Download Agent Plugin"
         - wait_ms: 300
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:15.859Z'
+      bifrost_sha: 72fc07f5fcdd45fc81482fb2283f4a2899fd7084
+      timestamp: '2026-12-28T23:16:02.040Z'
   - id: sso-microsoft-card-empty
     image: src/assets/public-docs/sso/microsoft-card-empty.png
     route: /settings/sso
@@ -1355,8 +1341,8 @@ entries:
       type: how-to
       heading: Configure Microsoft (Entra ID)
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:15.933Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:33.129Z'
   - id: sso-add-google-dialog
     image: src/assets/public-docs/sso/add-google-dialog.png
     route: /settings/sso
@@ -1373,8 +1359,8 @@ entries:
       type: how-to
       heading: Configure Google
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:15.988Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:33.194Z'
   - id: sso-add-oidc-dialog
     image: src/assets/public-docs/sso/add-oidc-dialog.png
     route: /settings/sso
@@ -1391,8 +1377,8 @@ entries:
       type: how-to
       heading: Configure generic OIDC
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:16.038Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:33.245Z'
   - id: sso-configured-state
     image: src/assets/public-docs/sso/configured-state.png
     route: /settings/sso
@@ -1412,8 +1398,8 @@ entries:
       type: how-to
       heading: Multiple Providers
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:16.117Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:33.290Z'
   - id: sso-login-buttons
     image: src/assets/public-docs/sso/login-buttons.png
     route: /login
@@ -1430,8 +1416,8 @@ entries:
       type: how-to
       heading: SSO buttons on the login page
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:16.168Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:33.329Z'
   - id: passkeys-security-landing
     image: src/assets/public-docs/passkeys/security-landing.png
     route: /user-settings/security
@@ -1449,8 +1435,8 @@ entries:
       type: how-to
       heading: Open Security settings
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:16.216Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:33.377Z'
   - id: passkeys-add-dialog
     image: src/assets/public-docs/passkeys/add-dialog.png
     route: /user-settings/security
@@ -1473,8 +1459,8 @@ entries:
       type: how-to
       heading: Add a passkey
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:16.274Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:33.433Z'
   - id: passkeys-name-prompt
     image: src/assets/public-docs/passkeys/name-prompt.png
     route: /user-settings/security
@@ -1503,8 +1489,8 @@ entries:
       type: how-to
       heading: Name the passkey
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:16.326Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:33.486Z'
   - id: passkeys-registered-list
     image: src/assets/public-docs/passkeys/registered-list.png
     route: /user-settings/security
@@ -1526,8 +1512,8 @@ entries:
       type: how-to
       heading: Registered passkeys
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:16.377Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:33.531Z'
   - id: mcp-external-servers-list
     image: src/assets/public-docs/mcp/external-servers-list.png
     route: /mcp-servers
@@ -1548,8 +1534,8 @@ entries:
       type: how-to
       heading: Step 1
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:16.425Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:33.597Z'
   - id: mcp-external-server-detail
     image: src/assets/public-docs/mcp/external-server-detail.png
     route: /mcp-servers/11111111-1111-1111-1111-111111111111
@@ -1575,8 +1561,8 @@ entries:
       type: how-to
       heading: Step 2
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:16.471Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:33.657Z'
   - id: mcp-external-connection-edit
     image: src/assets/public-docs/mcp/external-connection-edit.png
     route: /mcp-servers/11111111-1111-1111-1111-111111111111/connections/cccccccc-cccc-cccc-cccc-cccccccccccc/edit
@@ -1600,15 +1586,15 @@ entries:
       actions:
         - goto_spa: /mcp-servers/11111111-1111-1111-1111-111111111111/connections/cccccccc-cccc-cccc-cccc-cccccccccccc/edit
         - wait_ms: 1500
-        - wait_for: text="Available in user chat"
+        - wait_for: text="Available in User Chat"
         - wait_ms: 300
     diataxis:
       page: src/content/docs/docs/how-to-guides/mcp/external-servers.mdx
       type: how-to
       heading: Step 3
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:16.519Z'
+      bifrost_sha: 72fc07f5fcdd45fc81482fb2283f4a2899fd7084
+      timestamp: '2026-12-28T23:16:02.089Z'
   - id: mcp-agent-connections-panel
     image: src/assets/public-docs/mcp/agent-connections-panel.png
     route: /agents/aaaa1111-1111-1111-1111-111111111111
@@ -1647,8 +1633,8 @@ entries:
       type: how-to
       heading: Step 4
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:16.572Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:33.711Z'
   - id: mcp-user-connections
     image: src/assets/public-docs/mcp/user-connections.png
     route: /user-settings/connections
@@ -1666,14 +1652,14 @@ entries:
           fixture: fixtures/mcp-user-credentials-mixed.json
       actions:
         - wait_ms: 1500
-        - wait_for: text=My Connections
+        - wait_for: section[aria-label="Personal Connections"]
     diataxis:
       page: src/content/docs/docs/how-to-guides/mcp/per-user-mcp-credentials.mdx
       type: how-to
       heading: Connect from settings
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:16.626Z'
+      bifrost_sha: 72fc07f5fcdd45fc81482fb2283f4a2899fd7084
+      timestamp: '2026-12-28T23:16:02.165Z'
   - id: core-concepts-solutions
     image: src/assets/public-docs/core-concepts/solutions.png
     route: /solutions
@@ -1683,8 +1669,8 @@ entries:
       type: explanation
       heading: Solutions
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:16.679Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:33.757Z'
     capture:
       mocks:
         - url: '**/api/solutions'
@@ -1706,8 +1692,8 @@ entries:
       type: explanation
       heading: Row-level policies
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:16.731Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:33.806Z'
     capture:
       mocks:
         - url: '**/api/tables'
@@ -1730,8 +1716,8 @@ entries:
       type: explanation
       heading: Knowledge
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:16.787Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:33.860Z'
     capture:
       mocks:
         - url: '**/api/knowledge-sources/documents'
@@ -1759,8 +1745,8 @@ entries:
       type: explanation
       heading: The Roles page
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:16.841Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:33.904Z'
     capture:
       mocks:
         - url: '**/api/roles'
@@ -1797,8 +1783,8 @@ entries:
         - wait_for: role=heading[name="Users"][level=1]
         - wait_for: td:has-text("dana@acme-msp.com")
     captured_at:
-      bifrost_sha: 55bdecbd9e25eab032ef5fd5ccdfcbe47c13f767
-      timestamp: '2026-11-28T16:04:19.299Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:33.946Z'
   - id: core-concepts-organizations
     image: src/assets/public-docs/core-concepts/organizations.png
     route: /organizations
@@ -1808,8 +1794,8 @@ entries:
       type: explanation
       heading: Organizations
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:16.882Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:33.998Z'
     capture:
       mocks:
         - url: '**/api/organizations'
@@ -1827,8 +1813,8 @@ entries:
       type: explanation
       heading: Configuration
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:16.930Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:34.041Z'
     capture:
       mocks:
         - url: '**/api/config'
@@ -1864,8 +1850,8 @@ entries:
       type: explanation
       heading: Source types
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:16.972Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:34.095Z'
   - id: microsoft-event-sources
     image: src/assets/public-docs/events/microsoft-event-sources.png
     route: /event-sources
@@ -1889,8 +1875,8 @@ entries:
       type: how-to
       heading: Microsoft Event Sources
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:17.013Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:34.150Z'
   - id: core-concepts-chat
     image: src/assets/public-docs/core-concepts/chat.png
     route: /chat/c1a2b3c4-0000-4000-8000-000000000001
@@ -1900,8 +1886,8 @@ entries:
       type: explanation
       heading: Chat
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:17.060Z'
+      bifrost_sha: 72fc07f5fcdd45fc81482fb2283f4a2899fd7084
+      timestamp: '2026-12-28T23:16:02.233Z'
     capture:
       mocks:
         - url: '**/api/chat/model-profiles'
@@ -1925,8 +1911,6 @@ entries:
         - url: '**/api/chat/conversations/*/messages?**'
           fixture: fixtures/chat-messages.json
       actions:
-        - wait_for: text=Recent Conversations
-        - wait_for: text=Balanced
         - wait_for: text=incident-notes.pdf
         - wait_ms: 600
   - id: chat-artifacts-library
@@ -1944,7 +1928,7 @@ entries:
         - url: '**/api/chat/conversations?**'
           fixture: fixtures/chat-conversations.json
       actions:
-        - wait_for: h1:has-text("Artifacts")
+        - wait_for: h1[tabindex="-1"]:has-text("Artifacts")
         - wait_for: text="Quarterly Security Review.pdf"
         - wait_ms: 300
     diataxis:
@@ -1952,8 +1936,8 @@ entries:
       type: how-to
       heading: Manage Chat files
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:17.106Z'
+      bifrost_sha: 72fc07f5fcdd45fc81482fb2283f4a2899fd7084
+      timestamp: '2026-12-28T23:16:02.278Z'
   - id: ai-memory-preferences
     image: src/assets/public-docs/ai/memory-preferences.png
     route: /user-settings/preferences
@@ -1977,8 +1961,8 @@ entries:
         - wait_for: text="Saved Memories"
         - wait_ms: 800
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:17.149Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:34.206Z'
   - id: core-concepts-entity-management
     image: src/assets/public-docs/core-concepts/entity-management.png
     route: /entity-management
@@ -1988,8 +1972,8 @@ entries:
       type: explanation
       heading: Entity Management
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:17.193Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:34.262Z'
     capture:
       mocks:
         - url: '**/api/workflows'
@@ -2043,8 +2027,8 @@ entries:
         - click: text="Custom Claims"
         - wait_for: text=managed_site_ids
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:17.236Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:34.314Z'
   - id: settings-branding
     image: src/assets/public-docs/operations/branding.png
     route: /settings/branding
@@ -2063,8 +2047,8 @@ entries:
         - wait_for: text="Brand Logos"
         - wait_ms: 300
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:17.279Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:34.355Z'
   - id: llm-config
     image: src/assets/public-docs/operations/llm-config.png
     route: /settings/ai
@@ -2094,8 +2078,8 @@ entries:
         - wait_for: text="Assignments"
         - wait_ms: 300
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:17.323Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:34.400Z'
   - id: ai-platform-memory-instructions
     image: src/assets/public-docs/ai/platform-memory-instructions.png
     route: /settings/ai-instructions
@@ -2119,8 +2103,8 @@ entries:
         - wait_for: text="Operating boundaries"
         - wait_ms: 300
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:17.367Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:34.456Z'
   - id: operations-files
     image: src/assets/public-docs/operations/files.png
     route: /files
@@ -2146,8 +2130,8 @@ entries:
         - wait_for: button:has-text("New Share")
         - wait_ms: 300
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:17.409Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:34.501Z'
   - id: settings-github
     image: src/assets/public-docs/operations/github-settings.png
     route: /settings/github
@@ -2164,8 +2148,8 @@ entries:
       actions:
         - wait_for: '[aria-label="Connected GitHub repository"]:has-text("Connected")'
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:17.453Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:34.580Z'
   - id: operations-maintenance
     image: src/assets/public-docs/operations/maintenance.png
     route: /settings/maintenance
@@ -2185,8 +2169,8 @@ entries:
       page: src/content/docs/docs/how-to-guides/operations/maintenance.mdx
       type: how-to
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:17.502Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:34.626Z'
   - id: operations-workflow-keys
     image: src/assets/public-docs/operations/workflow-keys.png
     route: /settings/workflow-keys
@@ -2210,8 +2194,8 @@ entries:
       page: src/content/docs/docs/how-to-guides/operations/workflow-keys.mdx
       type: how-to
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:17.552Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:34.678Z'
   - id: solution-detail-overview
     image: src/assets/public-docs/solutions/detail-overview.png
     route: /solutions/11111111-1111-1111-1111-111111111111
@@ -2250,8 +2234,8 @@ entries:
       page: src/content/docs/docs/core-concepts/solutions.mdx
       type: explanation
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:17.608Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:34.739Z'
   - id: solution-detail-setup
     image: src/assets/public-docs/solutions/setup-wizard.png
     route: /solutions/11111111-1111-1111-1111-111111111111
@@ -2294,8 +2278,8 @@ entries:
       page: src/content/docs/docs/how-to-guides/solutions/connection-references.mdx
       type: how-to
     captured_at:
-      bifrost_sha: 4b8c2b224eefd39caa134de16d728b9fbd8bfaa7
-      timestamp: '2026-11-07T01:34:17.653Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:34.790Z'
   - id: solutions-source-picker
     image: src/assets/public-docs/solutions/source-picker.png
     route: /solutions
@@ -2320,8 +2304,8 @@ entries:
       page: src/content/docs/docs/core-concepts/solutions.mdx
       type: explanation
     captured_at:
-      bifrost_sha: a0f838bd6fe2c8bc8177b358902ac99a808a40d1
-      timestamp: '2026-11-07T01:38:55.579Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:34.849Z'
   - id: fast-path-capacity
     image: src/assets/public-docs/workflows/fast-path-capacity.png
     route: /settings/kubernetes-executions
@@ -2383,5 +2367,5 @@ entries:
       type: how-to
       heading: Select Workflow Priority
     captured_at:
-      bifrost_sha: 5c9dac6a6ba2fe975b59d49a582987c3b49c3da6
-      timestamp: '2026-11-10T13:22:25.076Z'
+      bifrost_sha: aa611910fc05d01e25b0c0ff2b3de785af558872
+      timestamp: '2026-12-28T23:12:34.885Z'
