@@ -40,7 +40,7 @@ Use **HMAC** when another system should open the form for a verified external co
 5. Copy the generated secret when it is shown. Bifrost does not show it again.
 6. Generate iframe URLs on your server by adding query parameters and a valid `hmac` signature to `/embed/forms/{form_id}`.
 
-HMAC embed sessions are scoped to the form and the verified query parameters. The iframe opens the form without normal Bifrost chrome and, after submission, can show the execution result for that signed session.
+HMAC embed sessions are scoped to the form and the verified query parameters. After submission, the iframe shows the confirmation message by default. Enable **Show Execution After Submission** to open the workflow run page for that signed session. For a Solution-managed form, change this setting in the Solution.
 
 ### Signing contract
 
